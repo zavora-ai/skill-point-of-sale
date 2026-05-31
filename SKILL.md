@@ -1,62 +1,9 @@
 ---
 name: point-of-sale
 description: Orchestrate point-of-sale operations — ring up sales, process payments (cash/card/mobile money/QR), manage carts, apply discounts, handle loyalty, generate e-invoices and receipts, manage shifts, and process refunds. Use when processing a sale, scanning barcodes, taking payments, applying discounts, checking loyalty points, opening/closing registers, generating receipts, or handling returns.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-pos server connected. Supports 22 e-invoice standards, 24 languages, 20+ QR payment providers.
-allowed-tools:
-  - product_register
-  - cart_create
-  - cart_add_item
-  - cart_remove_item
-  - cart_apply_discount
-  - cart_get
-  - barcode_lookup
-  - payment_process
-  - payment_qr_generate
-  - split_tender
-  - multi_currency_checkout
-  - ebt_snap_pay
-  - meal_voucher
-  - fiscal_config
-  - einvoice_generate
-  - receipt_generate
-  - receipt_sign
-  - receipt_bilingual
-  - cart_void
-  - price_override
-  - cart_suspend
-  - cart_recall
-  - suspended_list
-  - receipt_reprint
-  - role_set_limits
-  - authorize_check
-  - age_verify
-  - shift_open
-  - shift_close
-  - daily_summary
-  - loyalty_check
-  - loyalty_redeem
-  - us_tax_lookup
-  - tip_calculate
-  - tip_add
-  - env_levy_add
-  - tax_category_set
-  - buyer_identify
-  - refund
-tags:
-  - business
-  - pos
-  - retail
-  - payments
-  - sales
-  - receipts
-  - loyalty
-  - fiscal
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [product_register, cart_create, cart_add_item, cart_remove_item, cart_apply_discount, cart_get, barcode_lookup, payment_process, payment_qr_generate, split_tender, multi_currency_checkout, ebt_snap_pay, meal_voucher, fiscal_config, einvoice_generate, receipt_generate, receipt_sign, receipt_bilingual, cart_void, price_override, cart_suspend, cart_recall, suspended_list, receipt_reprint, role_set_limits, authorize_check, age_verify, shift_open, shift_close, daily_summary, loyalty_check, loyalty_redeem, us_tax_lookup, tip_calculate, tip_add, env_levy_add, tax_category_set, buyer_identify, refund]
 metadata:
   author: Zavora AI
   mcp-server: mcp-pos
